@@ -1,0 +1,36 @@
+## High priority
+* Yesod 1.4 scaffolding
+* "Сменная" капча
+* Папки загружаемых файлов
+
+## Low priority
+* maximumContentLength (?)
+* post abbreviation
+* .op-post, .reply-post -> .post, .reply, .op
+* JS settings
+* Мод-логи
+* Объединение и перенос тредов
+
+***
+
+https://github.com/ahushh/Monaba/commit/e8539debe9ccbb0c08a1fbbf7af50bfbf9b1a322
+
+https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897
+
+https://github.com/ahushh/Monaba/commit/08a180ac292eab0f029ec8090a08c30f6fe99b95
+
+https://github.com/ahushh/Monaba/commit/49b5fe347193614322f0d2d450816528c496e70b
+
+https://github.com/ahushh/Monaba/commit/16ea0266d6e5d8523a8edc61e79460753e909e73
+
+https://github.com/ahushh/Monaba/commit/f8fd3958069da68e79104acaaafe957f4b559f50
+
+https://github.com/ahushh/Monaba/commit/b662ec999d9bdaa3ac6bd2ad50f0a2d0dbbf0464
+
+https://github.com/ahushh/Monaba/commit/902eb7a4552acd308aaa859662dd23a5b5948757
+
+https://github.com/ahushh/Monaba/commit/ce5097f2dca2faf9a797cfbf61b4b31697b58bca
+
+https://github.com/ahushh/Monaba/commit/f151f5be3b34888d734f503a58a1613543ea425e
+
+https://github.com/ahushh/Monaba/commit/280f0398837db93966219a91ac547ce37abc46e8
