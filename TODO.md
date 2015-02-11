@@ -1,6 +1,5 @@
 ## High priority
 * Yesod 1.4 scaffolding
-* "Сменная" капча
 * Папки загружаемых файлов
 
 ## Low priority
