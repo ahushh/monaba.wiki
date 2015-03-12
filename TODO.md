@@ -1,6 +1,5 @@
 ## High priority
 * Yesod 1.4 scaffolding
-* Папки загружаемых файлов
 
 ## Low priority
 * maximumContentLength (?)
