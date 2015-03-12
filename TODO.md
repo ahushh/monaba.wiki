@@ -11,10 +11,10 @@
 * Поддержка старой оперы
 * Ответ из /feed/
 * Делать превью для тяжелых картинок
+* boardShowEditHistory починить
+* boardShowPostDate добавить
 
 ***
-
-https://github.com/ahushh/Monaba/commit/e8539debe9ccbb0c08a1fbbf7af50bfbf9b1a322
 
 https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897
 
