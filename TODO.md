@@ -9,12 +9,20 @@
 * Мод-логи
 * Объединение и перенос тредов
 * Поддержка старой оперы
-* Нормальная форма постинга. Ответ из /feed/
+* Ответ из /feed/
 * Делать превью для тяжелых картинок
 * boardShowEditHistory починить
 * boardShowPostDate добавить
 
 ***
+
+https://github.com/ahushh/Monaba/commit/c4cecdf3279488263408965ad73f65bc5b4073ed
+
+https://github.com/ahushh/Monaba/commit/20e18914d3532e36a8106518973e330d5f89b0c1
+
+https://github.com/ahushh/Monaba/commit/f61f1c581a390400e970f4d1fe98f02427b4c65b
+
+https://github.com/ahushh/Monaba/commit/36928394fdf1dac2f05e647e87046bc887fb01b2
 
 https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897
 
