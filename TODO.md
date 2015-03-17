@@ -13,6 +13,7 @@
 * Делать превью для тяжелых картинок
 * boardShowEditHistory починить
 * boardShowPostDate добавить
+* MIME types
 
 ***
 
