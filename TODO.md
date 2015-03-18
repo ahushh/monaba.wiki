@@ -14,6 +14,7 @@
 * boardShowEditHistory починить
 * boardShowPostDate добавить
 * постраничный просмотри ленты
+* баннеры
 
 ***
 
