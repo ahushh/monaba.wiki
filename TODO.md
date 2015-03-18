@@ -15,6 +15,7 @@
 * boardShowPostDate добавить
 * постраничный просмотри ленты
 * баннеры
+* multiple file upload одним инпутом
 
 ***
 
