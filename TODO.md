@@ -17,8 +17,6 @@
 
 ***
 
-https://github.com/ahushh/Monaba/commit/37fba8914749de22fdbaa2a98c8aa8bb1666de65
-
 https://github.com/ahushh/Monaba/commit/36ba0c0f1f07e2d377d22d78e58b789014139732
 
 https://github.com/ahushh/Monaba/commit/49b5fe347193614322f0d2d450816528c496e70b
