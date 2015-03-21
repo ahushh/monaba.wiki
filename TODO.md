@@ -13,6 +13,7 @@
 * постраничный просмотри ленты
 * баг в /feed/ теряются посты
 * баг нельзя ответить из борды, где запрещены новые треды. /news/
+* post.hamlet permissions ban/stick/locked/...
 
 * (?) multiple file upload одним инпутом
 
