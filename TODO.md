@@ -1,7 +1,4 @@
-## High priority
 * Yesod 1.4 scaffolding
-
-## Low priority
 * maximumContentLength (?)
 * post abbreviation
 * .op-post, .reply-post -> .post, .reply, .op
@@ -11,15 +8,13 @@
 * Кэшировать формы постинга в /feed/
 * Делать превью для тяжелых картинок
 * постраничный просмотри ленты
-* баг в /feed/ теряются посты
-* баг нельзя ответить из борды, где запрещены новые треды. /news/
+* баг: в /feed/ теряются посты
+* баг: нельзя ответить из борды, где запрещены новые треды. /news/ например
 * post.hamlet permissions ban/stick/locked/...
-
+* gobackto спрятать
 * (?) multiple file upload одним инпутом
 
 ***
-
-https://github.com/ahushh/Monaba/commit/f61f1c581a390400e970f4d1fe98f02427b4c65b
 
 https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897
 
