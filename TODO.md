@@ -11,7 +11,7 @@
 * (?) multiple file upload одним инпутом
 * мета-теги в настройках
 * превьюшки гифок пидорасит
-
+* youtube_loadTitles
 ***
 
 https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897
