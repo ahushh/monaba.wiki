@@ -2,8 +2,7 @@
 * maximumContentLength (?)
 * post abbreviation
 * .op-post, .reply-post -> .post, .reply, .op
-* Мод-логи
-* Объединение и перенос тредов
+* Мод-логи: удаление постов, логин/выход
 * Кэшировать формы постинга в /feed/
 * Делать превью для тяжелых картинок
 * постраничный просмотр ленты
@@ -15,7 +14,9 @@
 * camelcase или underscore!!!!
 * bind/apply/call
 * при добавлении номера поста пост-форма очищается в фиде
-* хранить HTML постов в базе
+* хранить HTML постов в базе (?)
+
+
 ***
 
 https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897
