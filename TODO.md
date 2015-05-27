@@ -15,9 +15,10 @@
 * bind/apply/call
 * при добавлении номера поста пост-форма очищается в фиде
 * хранить HTML постов в базе (?)
-
+* очищать инпут капчи после постинга
 
 ***
+https://github.com/ahushh/Monaba/commit/902eb7a4552acd308aaa859662dd23a5b5948757
 
 https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897
 
