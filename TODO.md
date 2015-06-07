@@ -25,7 +25,7 @@
 * Закладки
 * Просмотр удаленных постов и восстановление
 * Удаление файла по одному
-* 
+* filename sanitize
 
 ***
 https://github.com/ahushh/Monaba/commit/902eb7a4552acd308aaa859662dd23a5b5948757
