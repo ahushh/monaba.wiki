@@ -1,4 +1,3 @@
-* Yesod 1.4 scaffolding
 * maximumContentLength (?)
 * post abbreviation
 * .op-post, .reply-post -> .post, .reply, .op
@@ -27,6 +26,7 @@
 * Удаление файла по одному
 * filename sanitize
 * SQL оптимизация
+* staticDir
 
 ***
 https://github.com/ahushh/Monaba/commit/902eb7a4552acd308aaa859662dd23a5b5948757
