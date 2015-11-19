@@ -8,6 +8,7 @@
 * (?) Кеширование HTML (хранение HTML постов в базе)
 * (?) maximumContentLength
 * (?) post abbreviation
+* (?) появляется куча одинаковых постов в треде
 
 ***
 
