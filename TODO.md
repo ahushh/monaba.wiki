@@ -56,9 +56,9 @@
 
 Может что-то пригодится из мастер-ветки:
 
-[Add post search by IP](https://github.com/ahushh/Monaba/commit/902eb7a4552acd308aaa859662dd23a5b5948757]
+[Add post search by IP](https://github.com/ahushh/Monaba/commit/902eb7a4552acd308aaa859662dd23a5b5948757)
 
-[Add ability to move threads between boards](https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897]
+[Add ability to move threads between boards](https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897)
 
 [Wrap file thumbnails in a tag](https://github.com/ahushh/Monaba/commit/08a180ac292eab0f029ec8090a08c30f6fe99b95)
 
