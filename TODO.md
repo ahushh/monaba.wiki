@@ -56,20 +56,22 @@
 
 Может что-то пригодится из мастер-ветки:
 
-https://github.com/ahushh/Monaba/commit/902eb7a4552acd308aaa859662dd23a5b5948757
+[Add post search by IP](https://github.com/ahushh/Monaba/commit/902eb7a4552acd308aaa859662dd23a5b5948757]
 
-https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897
+[Add ability to move threads between boards](https://github.com/ahushh/Monaba/commit/f5e08147626c6f7f17cb841a85e471ab66fe3897]
 
-https://github.com/ahushh/Monaba/commit/08a180ac292eab0f029ec8090a08c30f6fe99b95
+[ Wrap file thumbnails in a tag](https://github.com/ahushh/Monaba/commit/08a180ac292eab0f029ec8090a08c30f6fe99b95)
 
-https://github.com/ahushh/Monaba/commit/49b5fe347193614322f0d2d450816528c496e70b
+[ Add ability to ignore specific boards on /~/, fix code style ](https://github.com/ahushh/Monaba/commit/49b5fe347193614322f0d2d450816528c496e70b)
 
-https://github.com/ahushh/Monaba/commit/16ea0266d6e5d8523a8edc61e79460753e909e73
+[ Fix embedded youtube player, add more youtube settings ](https://github.com/ahushh/Monaba/commit/16ea0266d6e5d8523a8edc61e79460753e909e73)
 
-https://github.com/ahushh/Monaba/commit/b662ec999d9bdaa3ac6bd2ad50f0a2d0dbbf0464
+[ Fix embedded youtube player, add more youtube settings ](https://github.com/ahushh/Monaba/commit/b662ec999d9bdaa3ac6bd2ad50f0a2d0dbbf0464)
 
-https://github.com/ahushh/Monaba/commit/ce5097f2dca2faf9a797cfbf61b4b31697b58bca
+[ Add modlog ](https://github.com/ahushh/Monaba/commit/ce5097f2dca2faf9a797cfbf61b4b31697b58bca)
 
-https://github.com/ahushh/Monaba/commit/f151f5be3b34888d734f503a58a1613543ea425e
+[ Add thread hiding ](https://github.com/ahushh/Monaba/commit/f151f5be3b34888d734f503a58a1613543ea425e)
 
-https://github.com/ahushh/Monaba/commit/280f0398837db93966219a91ac547ce37abc46e8
+[https://github.com/ahushh/Monaba/commit/f151f5be3b34888d734f503a58a1613543ea425e](https://github.com/ahushh/Monaba/commit/280f0398837db93966219a91ac547ce37abc46e8)
+
+[ Redone post abbreviation using a better approach (https://github.com/ahushh/Monaba/commit/55d0ce4387271ee636ee50d5026124424fc15b64)
