@@ -47,10 +47,8 @@
 
 Фиксы:
 * видно как дергается страница при кастомных отступах по бокам, гуглохром
-* удаление "только файлы" не работает не удаляет файлы - ничего не делает
-* removeElement removeChild в циклах
 * Переименовать классы .op-post, .reply-post -> .post, .reply, .op
-* блокировать кнопки во время http запросе
+* блокировать ссылки с onclick во время http запросе
 * редактирование постов: получать только текст, а не пост целиком. или получать пост со ссылкой на тред
 * SQL оптимизация
 
@@ -76,5 +74,3 @@
 [ Add complete thread hiding ](https://github.com/ahushh/Monaba/commit/f151f5be3b34888d734f503a58a1613543ea425e)
 
 [ Redone post abbreviation using a better approach ](https://github.com/ahushh/Monaba/commit/280f0398837db93966219a91ac547ce37abc46e8)
-
-[ Add censorship rating ](https://github.com/ahushh/Monaba/commit/55d0ce4387271ee636ee50d5026124424fc15b64)
