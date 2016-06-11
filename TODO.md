@@ -1,3 +1,4 @@
+destuid json
 runDB $ forM
 
 Премодерация доброчана:
