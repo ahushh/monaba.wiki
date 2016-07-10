@@ -1,3 +1,4 @@
+leave empty to select all boards
 сворачивать поты на премодерации
 rss fix
 
